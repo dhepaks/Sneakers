@@ -62,6 +62,8 @@ export const DetailsSection: React.FC<DetailsSectionProps> = ({
                   <img
                     src={topDownImg.src}
                     alt={topDownImg.alt}
+                    width={topDownImg.width}
+                    height={topDownImg.height}
                     referrerPolicy="no-referrer"
                     className="h-full w-full object-contain p-2 transition-transform duration-300 group-hover:scale-[1.03]"
                   />
@@ -87,6 +89,8 @@ export const DetailsSection: React.FC<DetailsSectionProps> = ({
                   <img
                     src={rearImg.src}
                     alt={rearImg.alt}
+                    width={rearImg.width}
+                    height={rearImg.height}
                     referrerPolicy="no-referrer"
                     className="h-full w-full object-contain p-2 transition-transform duration-300 group-hover:scale-[1.03]"
                   />

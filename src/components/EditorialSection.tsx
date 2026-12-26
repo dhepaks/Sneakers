@@ -65,6 +65,8 @@ export const EditorialSection: React.FC<EditorialSectionProps> = ({
                 <img
                   src={materialImg.src}
                   alt={materialImg.alt}
+                  width={materialImg.width}
+                  height={materialImg.height}
                   referrerPolicy="no-referrer"
                   className="h-full w-full object-cover transition-transform duration-300 hover:scale-105"
                 />
@@ -99,6 +101,8 @@ export const EditorialSection: React.FC<EditorialSectionProps> = ({
                 <img
                   src={lifestyleImg.src}
                   alt={lifestyleImg.alt}
+                  width={lifestyleImg.width}
+                  height={lifestyleImg.height}
                   referrerPolicy="no-referrer"
                   className="h-full w-full object-cover object-center transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                 />

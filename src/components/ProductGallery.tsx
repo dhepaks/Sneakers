@@ -88,6 +88,8 @@ export const ProductGallery: React.FC<ProductGalleryProps> = ({
               key={activeImage.id}
               src={activeImage.src}
               alt={activeImage.alt}
+              width={activeImage.width}
+              height={activeImage.height}
               referrerPolicy="no-referrer"
               onError={() => handleImageError(activeImage.id)}
               style={{
@@ -175,7 +177,9 @@ export const ProductGallery: React.FC<ProductGalleryProps> = ({
               ) : (
                 <img
                   src={image.src}
-                  alt={image.label}
+                  alt={image.alt}
+                  width={image.width}
+                  height={image.height}
                   referrerPolicy="no-referrer"
                   onError={() => handleImageError(image.id)}
                   className={`h-full w-full ${

@@ -4,6 +4,8 @@ export interface ProductImage {
   alt: string;
   label: string;
   caption: string;
+  width: number;
+  height: number;
   /** Aspect ratio / framing helper so full shoe silhouette is preserved */
   objectPosition?: string;
 }
@@ -85,6 +87,8 @@ export const PRODUCT_IMAGES: ProductImage[] = [
     alt: 'Pair of NORTHLINE Everyday Runner sneakers in cream mesh, beige suede, forest green, charcoal heel, and gum outsole on a clean white background',
     label: 'Front Three-Quarter',
     caption: 'Pair view against clean studio white.',
+    width: 1536,
+    height: 1024,
   },
   {
     id: 'side-profile',
@@ -92,6 +96,8 @@ export const PRODUCT_IMAGES: ProductImage[] = [
     alt: 'Side profile of a single NORTHLINE Everyday Runner showing outer silhouette, forest-green side stripe, cream midsole, and gum-rubber outsole',
     label: 'Side Profile',
     caption: 'Full outer silhouette with sculpted off-white midsole.',
+    width: 1774,
+    height: 887,
   },
   {
     id: 'material-detail',
@@ -99,6 +105,8 @@ export const PRODUCT_IMAGES: ProductImage[] = [
     alt: 'Close-up photograph of NORTHLINE Everyday Runner showing breathable cream mesh weave, beige and forest-green suede overlays, stitching, and printed NORTHLINE logo',
     label: 'Material Detail',
     caption: 'Breathable mesh, soft suede panels, and tonal flat laces.',
+    width: 1536,
+    height: 1024,
   },
   {
     id: 'lifestyle-sidewalk',
@@ -106,6 +114,8 @@ export const PRODUCT_IMAGES: ProductImage[] = [
     alt: 'Person wearing NORTHLINE Everyday Runner sneakers with dark olive trousers and white crew socks walking past a brick storefront on a tree-lined American city sidewalk',
     label: 'On Foot',
     caption: 'Styled on a city sidewalk with straight-leg olive twill.',
+    width: 1536,
+    height: 1024,
   },
   {
     id: 'top-down',
@@ -113,6 +123,8 @@ export const PRODUCT_IMAGES: ProductImage[] = [
     alt: 'Overhead top-down view of two NORTHLINE Everyday Runner sneakers displaying cream flat laces, woven tongue emblem, and branded insoles',
     label: 'Overhead View',
     caption: 'Low-profile collar, cream flat laces, and woven tongue mark.',
+    width: 1536,
+    height: 1024,
   },
   {
     id: 'rear-three-quarter',
@@ -120,6 +132,8 @@ export const PRODUCT_IMAGES: ProductImage[] = [
     alt: 'Rear three-quarter view of NORTHLINE Everyday Runner sneakers highlighting forest-green suede heel tab, muted charcoal heel panel, beige suede counter, and gum sole',
     label: 'Heel Detail',
     caption: 'Forest-green heel tab layered over a muted charcoal suede counter.',
+    width: 1536,
+    height: 1024,
   },
 ];
 
