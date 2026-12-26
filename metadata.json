@@ -1,0 +1,6 @@
+{
+  "name": "NORTHLINE",
+  "description": "NORTHLINE Everyday Runner — Everyday comfort meets understated style.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
